@@ -1,0 +1,5 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#A8E6CF"/>
+  <polygon points="200,80 320,220 280,320 120,320 80,220" fill="#FF8B94"/>
+  <text x="200" y="220" font-size="40" fill="white" text-anchor="middle" font-family="Arial">Image 3</text>
+</svg>
